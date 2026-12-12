@@ -1,34 +1,25 @@
-# Bookshop Sales Analysis
+# Bookshop SQL Project
 
-A beginner-friendly SQLite project for analyzing four months of sales for a
-small online bookshop. Practice filtering, grouping, joins, set operations,
-common table expressions, window functions, and month-over-month analysis.
+This is a small SQLite project I made while practicing basic SQL concepts.
+It analyzes four months of sales for a fictional bookshop using a small
+dataset of customers, books, orders, and order items.
 
-The project contains fictional data for 16 customers, 17 books, 56 orders,
-and 103 order lines covering January through April 2025.
+The project helped me practice:
 
-## What you will learn
+- `SELECT`, `WHERE`, `ORDER BY`, and `GROUP BY`
+- Aggregate functions such as `COUNT` and `SUM`
+- Joins between multiple tables
+- Subqueries and `NOT EXISTS`
+- Common table expressions
+- Window functions such as `LAG` and `DENSE_RANK`
 
-This is a guided SQL practice project for complete beginners and early
-intermediate learners. The exercises introduce concepts in a practical order:
+The data covers January through April 2025 and contains 16 customers,
+17 books, 56 orders, and 103 order lines.
 
-1. Selecting columns and filtering rows
-2. Sorting and limiting result sets
-3. Counting, grouping, and aggregating values
-4. Joining customer, order, item, and book tables
-5. Using subqueries and `NOT EXISTS`
-6. Using common table expressions (`WITH`)
-7. Ranking results and comparing rows with window functions
+## Tools
 
-The project uses one small, consistent dataset so you can focus on SQL rather
-than setup. Currency is stored as integer cents to avoid decimal rounding
-errors.
-
-## Requirements
-
-- [SQLite 3.31 or newer](https://www.sqlite.org/download.html) for window-function
-  support
-- A SQLite editor such as DB Browser for SQLite, or the SQLite command-line tool
+- SQLite
+- DB Browser for SQLite or the SQLite command-line tool
 
 ## Quick start
 
@@ -54,8 +45,7 @@ Create a fresh database with the included schema and sample data:
 sqlite3 bookshop.db < setup.sql
 ```
 
-On Windows PowerShell, redirecting the file with `<` is not supported by all
-PowerShell versions. Use the SQLite shell instead:
+On Windows PowerShell, use the SQLite shell:
 
 ```powershell
 sqlite3 bookshop.db
@@ -68,7 +58,7 @@ sqlite> .quit
 ```
 
 You can also open [setup.sql](setup.sql) in a SQLite editor and execute the
-whole script. The script is rerunnable and replaces the project tables.
+whole script.
 
 ## Project files
 
@@ -78,19 +68,6 @@ whole script. The script is rerunnable and replaces the project tables.
 | [setup.sql](setup.sql) | Schema and sample data |
 | [solutions.sql](solutions.sql) | Worked SQL answers |
 | [bookshop.db](bookshop.db) | Ready-to-query SQLite database |
-
-## Recommended learning flow
-
-1. Open the database and run the `COUNT(*)` example above.
-2. Read the table descriptions and join relationships in the data section
-   below.
-3. Complete exercises 1-4 before looking at the worked answers.
-4. Move to exercises 5-8, then try the ranking and window-function exercises.
-5. Write the capstone note in your own words using the query results.
-6. Rebuild the database if you change it while practicing.
-
-There is no automatic grader. Each exercise includes a result to check
-yourself, making this project suitable for self-study or coursework.
 
 ## Worked solutions
 
