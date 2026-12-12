@@ -1,0 +1,13 @@
+# SQLite working files
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+
+# Editor and operating-system files
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
